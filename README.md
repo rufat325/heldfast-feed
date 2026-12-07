@@ -1,8 +1,8 @@
 # MCP server tool changes
 
-Last change observed 2026-12-06T23:01:27+00:00. Built by `research/feed/watch.py` on the `main` branch. Watching 19892 npm servers from the official MCP registry (checked for a new release: 154 daily, the rest weekly; a new release is started in a container with no network) and 47942 hosted endpoints (read daily, and every four hours while they keep changing).
+Last change observed 2026-12-07T09:03:08+00:00. Built by `research/feed/watch.py` on the `main` branch. Watching 19892 npm servers from the official MCP registry (checked for a new release: 154 daily, the rest weekly; a new release is started in a container with no network) and 47942 hosted endpoints (read daily, and every four hours while they keep changing).
 
-167303 changes to a tool definition: 6337 npm releases (6091 observed live, 246 from the [churn study](https://github.com/rufat325/heldfast/blob/main/docs/CHURN.md)) and 160966 readings of hosted servers that found their tools changed; 5950 where `heldfast wrap --drift graded` would refuse something. [Per operator, and by kind of change](#per-operator).
+167453 changes to a tool definition: 6337 npm releases (6091 observed live, 246 from the [churn study](https://github.com/rufat325/heldfast/blob/main/docs/CHURN.md)) and 161116 readings of hosted servers that found their tools changed; 5954 where `heldfast wrap --drift graded` would refuse something. [Per operator, and by kind of change](#per-operator).
 
 Licence: this project's own data (measurements, dates, grades, counts, digests, checkpoints) is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The tool definitions recorded here are the servers' own text and remain their authors'; to ask for something to be removed, open an issue.
 
@@ -23,70 +23,70 @@ pip install opentimestamps-client && ots verify checkpoints/$day.json.ots
 
 | published | server | release | tools | grade |
 |---|---|---|---|---|
-| 2026-12-06 | `remote/com.theagentcolosseum/agent-colosseum` | 2026-12-05T173456429483 -> 2026-12-06T230129663371 | 6 changed (every tool) | quiet |
-| 2026-12-06 | `remote/io.github.andzar22/offstereo` | 2026-12-06T140235565742 -> 2026-12-06T230126682431 | 1 changed | quiet |
-| 2026-12-06 | `remote/xyz.urbangametheory/urban-game-theory` | 2026-12-06T015818162324 -> 2026-12-06T230122235393 | 2 changed | quiet |
-| 2026-12-06 | `remote/com.tickmarkbooks/mcp` | 2026-12-06T140227854831 -> 2026-12-06T230119279456 | 4 changed | quiet |
-| 2026-12-06 | `remote/com.stunlist/stunlist` | 2026-12-05T173438501244 -> 2026-12-06T230114996781 | 1 added | review |
-| 2026-12-06 | `remote/com.idosgames/platform` | 2026-12-06T140222732476 -> 2026-12-06T230114619884 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.caelaralabs/seo` | 2026-12-04T140320405746 -> 2026-12-06T230111897848 | 18 changed, 35 removed (every tool) | quiet |
-| 2026-12-06 | `remote/pl.finwire/data` | 2026-12-04T233741617823 -> 2026-12-06T230108020237 | 2 changed, 3 added | quiet |
-| 2026-12-06 | `remote/io.github.joelp22-maker/referencesource` | 2026-12-05T173432460874 -> 2026-12-06T230107430516 | 2 changed | quiet |
-| 2026-12-06 | `remote/dev.workers.pomlabs.pom-data-api/shopee-brazil-scraper` | 2026-12-06T140216775053 -> 2026-12-06T230105450927 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.professorotter/activities` | 2026-12-06T140217672021 -> 2026-12-06T230106106388 | 45 changed (every tool) | quiet |
-| 2026-12-06 | `remote/dev.workers.pomlabs.pom-data-api/google-ads-transparency-scraper` | 2026-12-06T140216358521 -> 2026-12-06T230104952943 | 1 changed | quiet |
-| 2026-12-06 | `remote/dev.workers.pomlabs.pom-data-api/amazon-reviews-deep` | 2026-12-06T140216217241 -> 2026-12-06T230105198563 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.phantompipe/phantom-pipe` | 2026-12-06T015805205760 -> 2026-12-06T230104070030 | 5 changed | review |
-| 2026-12-06 | `remote/io.outil/outil` | 2026-12-05T173427736133 -> 2026-12-06T230103038646 | 8 changed, 1 added | quiet |
-| 2026-12-06 | `remote/network.moonbeam.next/api-onesource-io` | 2026-12-06T140214590147 -> 2026-12-06T230059867420 | 1 added, 1 removed | quiet |
-| 2026-12-06 | `remote/io.github.GeminiGeorge22/fmf-walletintel` | 2026-12-04T013620623656 -> 2026-12-06T230058522996 | 3 changed | quiet |
-| 2026-12-06 | `remote/dev.uptimepage/uptimepage` | 2026-12-04T113711370044 -> 2026-12-06T230057128581 | 5 changed | quiet |
-| 2026-12-06 | `remote/io.github.corsur/swarm-tips` | 2026-12-06T140211280331 -> 2026-12-06T230055186368 | 3 changed | quiet |
-| 2026-12-06 | `remote/com.rivalsweeper/signals` | 2026-12-04T113635912598 -> 2026-12-06T230054381634 | 1 added | quiet |
-| 2026-12-06 | `remote/pl.qualityisland/mcp` | 2026-12-06T140210014306 -> 2026-12-06T230054816120 | 7 changed (every tool) | quiet |
-| 2026-12-06 | `remote/swiss.openhelvetia/gateway` | 2026-12-06T140208511742 -> 2026-12-06T230052984157 | 13 changed | quiet |
-| 2026-12-06 | `remote/io.kompare/search` | 2026-12-06T140208392477 -> 2026-12-06T230052242292 | 2 changed | quiet |
-| 2026-12-06 | `remote/dev.kitscout/kitscout` | 2026-12-06T140205707447 -> 2026-12-06T230050693887 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.dilutionscan/mcp` | 2026-12-05T173413429485 -> 2026-12-06T230050129129 | 2 changed | quiet |
-| 2026-12-06 | `remote/io.github.torsviklabs/contraptify` | 2026-12-05T083402015238 -> 2026-12-06T230048698443 | 4 changed | quiet |
-| 2026-12-06 | `remote/io.github.qxxx5vyd77-byte/directors-lookbook` | 2026-12-06T140201364746 -> 2026-12-06T230045548349 | 1 changed | quiet |
-| 2026-12-06 | `remote/ai.instabids/instabids` | 2026-12-06T140157459582 -> 2026-12-06T230042504297 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.scriptmasterlabs/hive402` | 2026-12-06T140155771123 -> 2026-12-06T230040953806 | 17 changed (every tool) | quiet |
-| 2026-12-06 | `remote/com.ksaworks/goldcoach` | 2026-12-05T173400100307 -> 2026-12-06T230040529003 | 1 changed | quiet |
-| 2026-12-06 | `remote/org.litote/errance` | 2026-12-05T173355012675 -> 2026-12-06T230039242194 | 2 changed | quiet |
-| 2026-12-06 | `remote/com.fillprompt/fillprompt` | 2026-12-04T233618788448 -> 2026-12-06T230038092835 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.eshopmcp/eshopmcp` | 2026-12-04T013523941718 -> 2026-12-06T230038301665 | 2 changed | quiet |
-| 2026-12-06 | `remote/com.dispatchmath/mcp` | 2026-12-06T140139275689 -> 2026-12-06T230037418777 | 4 changed | quiet |
-| 2026-12-06 | `remote/com.caelaralabs/crypto` | 2026-12-04T140113668926 -> 2026-12-06T230035381458 | 20 changed, 35 removed (every tool) | quiet |
-| 2026-12-06 | `remote/com.caelaralabs/compliance` | 2026-12-04T140111062787 -> 2026-12-06T230034361421 | 18 changed, 35 removed (every tool) | quiet |
-| 2026-12-06 | `remote/com.wellnessa-i/mcp` | 2026-12-04T013545825758 -> 2026-12-06T230034230003 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.thewellnesslondon/mcp` | 2026-12-06T140206184588 -> 2026-12-06T230033020050 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.synthexforge.x402/paid-agent-services` | 2026-12-04T233913362068 -> 2026-12-06T230034484215 | 2 changed | quiet |
-| 2026-12-06 | `remote/com.citedindex/mcp` | 2026-12-06T140130661918 -> 2026-12-06T230034625994 | 4 changed | quiet |
-| 2026-12-06 | `remote/io.github.wyroapi/wyro.1` | 2026-12-04T233807870714 -> 2026-12-06T230031977361 | 1 added | quiet |
-| 2026-12-06 | `remote/io.github.sorzio/sorzio` | 2026-12-06T015744944930 -> 2026-12-06T230033733747 | 7 changed | quiet |
-| 2026-12-06 | `remote/studio.gradients/mcp` | 2026-12-06T140204322964 -> 2026-12-06T230031512864 | 1 changed | quiet |
-| 2026-12-06 | `remote/io.github.Houski/property-data` | 2026-12-04T114843991736 -> 2026-12-06T230028977871 | 1 changed | quiet |
-| 2026-12-06 | `remote/io.bodywise/mcp` | 2026-12-06T015740262956 -> 2026-12-06T230033964879 | 1 changed | quiet |
-| 2026-12-06 | `remote/dev.workers.veritas-silicea.veritas-silicea-shop/art` | 2026-12-05T173408454030 -> 2026-12-06T230026844184 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.visdenda/public` | 2026-12-05T173410613832 -> 2026-12-06T230028964558 | 3 changed | quiet |
-| 2026-12-06 | `remote/com.auditnewportnews/public-archive` | 2026-12-04T013554069135 -> 2026-12-06T230027165821 | 1 changed | quiet |
-| 2026-12-06 | `remote/dev.workers.8bitbudgets.uk-drops-feed/uk-drops-feed` | 2026-12-04T233845398130 -> 2026-12-06T230025644258 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.theagentsindex/mcp` | 2026-12-06T140157553998 -> 2026-12-06T230024710041 | 4 changed | quiet |
-| 2026-12-06 | `remote/com.biggervs/biggervs` | 2026-12-06T015729197150 -> 2026-12-06T230027653353 | 1 changed | quiet |
-| 2026-12-06 | `remote/io.github.JustJuice55/telegram-catalog` | 2026-12-06T015738028942 -> 2026-12-06T230023736821 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.trackerhacker/mcp` | 2026-12-06T140127511988 -> 2026-12-06T230021288389 | 3 changed | quiet |
-| 2026-12-06 | `remote/com.avanciq/toolpulse` | 2026-12-04T233742041448 -> 2026-12-06T230020903277 | 3 added | quiet |
-| 2026-12-06 | `remote/io.zsign/zsign.1` | 2026-12-04T114337198020 -> 2026-12-06T230021129955 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.ticketfairy/ticket-fairy-public-events` | 2026-12-04T233846132362 -> 2026-12-06T230019418585 | 1 changed | quiet |
-| 2026-12-06 | `remote/co.barmaan/barmaan` | 2026-12-04T013420847570 -> 2026-12-06T230026073058 | 2 changed | quiet |
-| 2026-12-06 | `remote/io.github.rccola990-cloud/x402-agent-store` | 2026-12-06T140124977861 -> 2026-12-06T230018443631 | 1 added | quiet |
-| 2026-12-06 | `remote/io.github.orphik/specprism` | 2026-12-06T140152495240 -> 2026-12-06T230017742269 | 1 changed | quiet |
-| 2026-12-06 | `remote/com.soundprove/voice-bank` | 2026-12-04T233835514671 -> 2026-12-06T230019950681 | 2 changed | quiet |
+| 2026-12-07 | `remote/best.opendata.x402/web-intelligence` | 2026-12-06T140237873498 -> 2026-12-07T090317944731 | 3 changed | quiet |
+| 2026-12-07 | `remote/com.wintraits/wintraits` | 2026-12-06T140232637915 -> 2026-12-07T090303647848 | 1 changed, 2 added | quiet |
+| 2026-12-07 | `remote/io.github.dimabalony/whentofly` | 2026-12-06T140231950545 -> 2026-12-07T090303659980 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.vynqlo/vynqlo-mcp` | 2026-12-06T140231693492 -> 2026-12-07T090303558770 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.tickmarkbooks/mcp` | 2026-12-06T230119279456 -> 2026-12-07T090255541473 | 2 changed | quiet |
+| 2026-12-07 | `remote/com.thefomite/fomite` | 2026-12-06T015814042862 -> 2026-12-07T090253476661 | 1 changed | quiet |
+| 2026-12-07 | `remote/io.github.joelp22-maker/referencesource` | 2026-12-06T230107430516 -> 2026-12-07T090241959210 | 1 changed | quiet |
+| 2026-12-07 | `remote/ltd.qianyuan/qy-evolution` | 2026-12-06T140219600145 -> 2026-12-07T090246515332 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.partstable/mcp` | 2026-12-06T140216180447 -> 2026-12-07T090237187968 | 1 changed | quiet |
+| 2026-12-07 | `remote/io.github.donofdebt/ouncescout` | 2026-12-05T083416297212 -> 2026-12-07T090234268692 | 3 added | quiet |
+| 2026-12-07 | `remote/me.miow/miow` | 2026-12-05T173421779089 -> 2026-12-07T090227358412 | 3 changed | quiet |
+| 2026-12-07 | `remote/io.github.corsur/swarm-tips` | 2026-12-06T230055186368 -> 2026-12-07T090224788932 | 2 changed | quiet |
+| 2026-12-07 | `remote/com.splitscanner/mcp` | 2026-12-05T173420484632 -> 2026-12-07T090222887648 | 1 changed | quiet |
+| 2026-12-07 | `remote/io.github.RidioDevelopment/socialcrawl` | 2026-12-05T173419496969 -> 2026-12-07T090222386638 | 1 changed | quiet |
+| 2026-12-07 | `remote/io.l3r/mcp` | 2026-12-06T015757222414 -> 2026-12-07T090217642114 | 2 changed | quiet |
+| 2026-12-07 | `remote/dev.kitscout/kitscout` | 2026-12-06T230050693887 -> 2026-12-07T090213016153 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.jojapi/sms-verify` | 2026-12-06T140207311564 -> 2026-12-07T090212787792 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.dilutionscan/mcp` | 2026-12-06T230050129129 -> 2026-12-07T090213730396 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.cuberithm.mcp/rotospider-layout` | 2026-12-05T173413863663 -> 2026-12-07T090216273448 | 1 changed | quiet |
+| 2026-12-07 | `remote/xyz.octio/octio` | 2026-12-06T140204720936 -> 2026-12-07T090204313760 | 2 changed | quiet |
+| 2026-12-07 | `remote/io.github.sorzio/sorzio` | 2026-12-06T230033733747 -> 2026-12-07T090205250317 | 1 added | quiet |
+| 2026-12-07 | `remote/io.github.Damien829/aipaygen` | 2026-12-06T015753247754 -> 2026-12-07T090208367922 | 1 changed | quiet |
+| 2026-12-07 | `remote/studio.gradients/mcp` | 2026-12-06T230031512864 -> 2026-12-07T090203706607 | 1 changed | quiet |
+| 2026-12-07 | `remote/io.github.iyuyoung/wordsearchclub` | 2026-12-06T015741383541 -> 2026-12-07T090202880777 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.croisa/mcp` | 2026-12-06T140203117079 -> 2026-12-07T090203584897 | 3 changed | quiet |
+| 2026-12-07 | `remote/io.github.qxxx5vyd77-byte/directors-lookbook` | 2026-12-06T230045548349 -> 2026-12-07T090204122881 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.visdenda/public` | 2026-12-06T230028964558 -> 2026-12-07T090202488814 | 9 changed, 1 added | quiet |
+| 2026-12-07 | `remote/ca.ovh.vps.vps-e972671e/chrysalis` | 2026-12-06T015742261789 -> 2026-12-07T090203808078 | 2 changed | quiet |
+| 2026-12-07 | `remote/io.github.TGS-checker/tracecheck` | 2026-12-05T173405939465 -> 2026-12-07T090201865854 | 3 changed | quiet |
+| 2026-12-07 | `remote/com.theagentsindex/mcp` | 2026-12-06T230024710041 -> 2026-12-07T090202132538 | 2 changed | quiet |
+| 2026-12-07 | `remote/io.github.solvettle/solvettle` | 2026-12-06T140157267177 -> 2026-12-07T090207029513 | 1 added | quiet |
+| 2026-12-07 | `remote/io.github.socialloopai/socialloop-mcp.1` | 2026-12-06T230016992227 -> 2026-12-07T090159295232 | 2 changed | quiet |
+| 2026-12-07 | `remote/com.waypointrecruit.jobs/healthcare-jobs` | 2026-12-06T015749993654 -> 2026-12-07T090200070841 | 2 changed | quiet |
+| 2026-12-07 | `remote/io.github.QDThead/signal-lab` | 2026-12-06T230015794657 -> 2026-12-07T090157254502 | 1 changed | quiet |
+| 2026-12-07 | `remote/ai.shorti/shorti` | 2026-12-06T140210442313 -> 2026-12-07T090157885160 | 2 changed | quiet |
+| 2026-12-07 | `remote/io.github.inchwormz/iter0-mcp` | 2026-12-06T140157800826 -> 2026-12-07T090204215864 | 1 changed | quiet |
+| 2026-12-07 | `remote/si.privatesuperintelligence/private-superintelligence` | 2026-12-06T015726990287 -> 2026-12-07T090155256103 | 7 changed | quiet |
+| 2026-12-07 | `remote/dev.pages.hodoyoku/japan-data` | 2026-12-06T140156088058 -> 2026-12-07T090155477081 | 1 added | quiet |
+| 2026-12-07 | `remote/com.multicinesortega/cartelera` | 2026-12-06T230005295419 -> 2026-12-07T090154521677 | 1 changed | quiet |
+| 2026-12-07 | `remote/io.github.petrkrulis2022/touchstone-mcp` | 2026-12-06T230002818727 -> 2026-12-07T090153833642 | 4 changed | quiet |
+| 2026-12-07 | `remote/com.toiseai/toise` | 2026-12-06T230001228788 -> 2026-12-07T090150007823 | 1 changed | quiet |
+| 2026-12-07 | `remote/ai.switchapp/switch` | 2026-12-05T083203287266 -> 2026-12-07T090150969021 | 2 changed | quiet |
+| 2026-12-07 | `remote/com.ortexo/mcp` | 2026-12-06T140127920120 -> 2026-12-07T090149079089 | 1 changed | quiet |
+| 2026-12-07 | `remote/ai.robowrite/mcp` | 2026-12-06T230000533215 -> 2026-12-07T090149604519 | 9 changed, 6 added | quiet |
+| 2026-12-07 | `remote/com.dispatchmath/mcp` | 2026-12-06T230037418777 -> 2026-12-07T090149908233 | 2 changed | quiet |
+| 2026-12-07 | `remote/pro.aicut/aicut` | 2026-12-06T225951135010 -> 2026-12-07T090145428089 | 1 changed, 8 added | quiet |
+| 2026-12-07 | `remote/io.github.dislop-ai/dislop` | 2026-12-06T140137614827 -> 2026-12-07T090149757256 | 5 changed | quiet |
+| 2026-12-07 | `remote/dev.cloro/cloro` | 2026-12-05T173331002722 -> 2026-12-07T090146407256 | 1 changed | review |
+| 2026-12-07 | `remote/io.github.Noetfield-Systems/mcp-foundry` | 2026-12-06T225949996787 -> 2026-12-07T090144222948 | 3 added | quiet |
+| 2026-12-07 | `remote/com.exploreworldai.legal/novacopilot` | 2026-12-06T225950127274 -> 2026-12-07T090143907180 | 14 changed, 2 added, 2 removed (every tool) | quiet |
+| 2026-12-07 | `remote/fr.ip73/ip73` | 2026-12-06T225946515226 -> 2026-12-07T090143333926 | 2 changed | quiet |
+| 2026-12-07 | `remote/net.hotelrefund/price-tracker` | 2026-12-06T015702445686 -> 2026-12-07T090142264709 | 1 changed | quiet |
+| 2026-12-07 | `remote/org.gamblemath/quant-lab` | 2026-12-06T140116780792 -> 2026-12-07T090142199124 | 4 changed | quiet |
+| 2026-12-07 | `remote/com.citedindex/mcp` | 2026-12-06T230034625994 -> 2026-12-07T090145824340 | 2 changed | quiet |
+| 2026-12-07 | `remote/app.vercel.fork-for-agents/fork` | 2026-12-06T225943949444 -> 2026-12-07T090141622545 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.enhancedint/shesmydoglady` | 2026-12-06T140055627527 -> 2026-12-07T090140269934 | 2 changed | quiet |
+| 2026-12-07 | `remote/io.github.hermoso-ai/hermoso.14` | 2026-12-06T140052189597 -> 2026-12-07T090139173245 | 3 changed | quiet |
+| 2026-12-07 | `remote/com.daedalmap/world_factbook` | 2026-12-06T015648643566 -> 2026-12-07T090138623916 | 1 changed | quiet |
+| 2026-12-07 | `remote/com.daedalmap/county-map` | 2026-12-06T015648684512 -> 2026-12-07T090138685835 | 2 changed | quiet |
+| 2026-12-07 | `remote/io.github.whiteknightonhorse/apibase` | 2026-12-06T225927172261 -> 2026-12-07T090137718133 | 2 removed | quiet |
 
 ## Per operator
 
-A few operators account for most of the changes, and many changes move only a number or an order: 112573 substantive, 53396 that changed only numbers (a catalogue counter ticking, a date), 1334 that only reordered a list. A number can still matter -- a price is one -- so this sorts the count, it excuses nothing. Grouped by hosted servers by registrable domain under the Public Suffix List (2026-09-24_13-26-36_UTC), private section included; npm servers by package. Approximate: it merges different customers of one host the list does not name, and splits an operator who uses several domains. Every event: [stats.json](stats.json).
+A few operators account for most of the changes, and many changes move only a number or an order: 112692 substantive, 53427 that changed only numbers (a catalogue counter ticking, a date), 1334 that only reordered a list. A number can still matter -- a price is one -- so this sorts the count, it excuses nothing. Grouped by hosted servers by registrable domain under the Public Suffix List (2026-09-24_13-26-36_UTC), private section included; npm servers by package. Approximate: it merges different customers of one host the list does not name, and splits an operator who uses several domains. Every event: [stats.json](stats.json).
 
 | operator | changes | substantive | numbers only | reordered only |
 |---|---|---|---|---|
@@ -97,9 +97,9 @@ A few operators account for most of the changes, and many changes move only a nu
 | `modevc.com` | 568 | 568 | 0 | 0 |
 | `civai.co` | 407 | 407 | 0 | 0 |
 | `revmesh2074.workers.dev` | 402 | 340 | 62 | 0 |
-| `hermoso.ai` | 328 | 327 | 1 | 0 |
+| `hermoso.ai` | 329 | 328 | 1 | 0 |
 | `sistaminuten.se` | 309 | 8 | 0 | 301 |
 | `afbudsrejser.dk` | 308 | 8 | 0 | 300 |
 | `akkilahdot.fi` | 308 | 8 | 0 | 300 |
 | `restplass.no` | 308 | 8 | 0 | 300 |
-| 13088 other operators | 64750 | 60625 | 3992 | 133 |
+| 13088 other operators | 64899 | 60743 | 4023 | 133 |
